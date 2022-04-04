@@ -1,6 +1,6 @@
 ##
 
-Hosting a great game session will typically involve two things adjusting the *maps* and *fraglimit* to the number of players.
+Hosting a great game session will typically involves adjusting the *maps* and *fraglimit* to the number of players.
 
 
 ## Fraglimit
