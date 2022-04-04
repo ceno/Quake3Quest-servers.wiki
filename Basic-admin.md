@@ -8,7 +8,7 @@ Adjusting the fraglimit is easy, it's just one command, for example: `set fragli
 
 Guidelines
 
-* 2 players - 10
+* 2 players - 10 frags
 * 3 players - 15
 * 4 players - 20
 * 6 players - 25
